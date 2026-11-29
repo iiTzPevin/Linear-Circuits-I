@@ -47,7 +47,7 @@ Linear-Circuits-I/
 
 - [Electrical & Computer Education](https://ecedu.org/lc-1)
 
-## Resource Contributors
+## Contributors
 
 - Lauren Caccamise
 - Matthew Giannacco
