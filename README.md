@@ -42,6 +42,7 @@ Linear-Circuits-I/
 - [Exam #1 Lectures By Dr. Vosoughi](https://www.youtube.com/playlist?list=PLR8Accwx4n28)
 - [Exam #2 Lectures By Dr. Vosoughi](https://www.youtube.com/playlist?list=PLFxPswAqvk-g)
 - [Exam #3 Lectures By Dr. Vosoughi](https://www.youtube.com/playlist?list=PLF_Rpaqwy-1s)
+- [Final Exam Lectures By Dr. Vosoughi](https://www.youtube.com/playlist?list=PLDiFrtQYuuMs)
 
 ## Helpful Websites
 
